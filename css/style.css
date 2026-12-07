@@ -1235,6 +1235,23 @@ p:last-child {
     }
 }
 
+.advisory-grid--three {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-2xl);
+}
+
+@media (max-width: 1024px) {
+    .advisory-grid--three {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .advisory-grid--three {
+        grid-template-columns: 1fr;
+    }
+}
+
 .advisory-column h3 {
     font-family: var(--font-display);
     font-size: var(--text-xl);
